@@ -247,7 +247,7 @@ camunda:
     elasticsearch:
       # Example assuming an existing user called 'camunda-admin'
       username: camunda-admin
-      password: camunda123
+      password: # elasticsearch password
       # Example assuming Elasticsearch is accessible at http://localhost:9200
       url: http://localhost:9200
       healthCheckEnabled: false
@@ -257,7 +257,7 @@ camunda:
     elasticsearch:
       # Example assuming an existing user called 'camunda-admin'
       username: camunda-admin
-      password: camunda123
+      password: # elasticsearch password
       # Example assuming Elasticsearch is accessible at http://localhost:9200
       url: http://localhost:9200
 
